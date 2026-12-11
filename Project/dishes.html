@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore traditional Congolese dishes, their ingredients, flavors and preparation methods.">
+    <title>Traditional Dishes | Taste of Congo</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="images/logo/taste-of-congo-icon.jpg"
+                 alt=""
+                 width="45"
+                 height="45">
+            <span>Taste of <strong>Congo</strong></span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+            ☰
+        </button>
+
+        <nav id="main-navigation" class="navigation">
+            <a href="index.html">Home</a>
+            <a href="dishes.html" class="active">Traditional Dishes</a>
+            <a href="ingredients.html">Ingredients</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <p class="eyebrow">EXPLORE OUR CUISINE</p>
+            <h1>Traditional Congolese Dishes</h1>
+            <p>
+                Discover the flavors, ingredients and traditions
+                behind our favorite dishes.
+            </p>
+        </section>
+
+        <section class="dishes-section section-container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR FOOD COLLECTION</p>
+                    <h2>Explore the Collection</h2>
+                </div>
+            </div>
+
+            <!-- SEARCH -->
+            <div class="search-container">
+                <label for="dish-search">Search for a dish</label>
+                <input type="search"
+                       id="dish-search"
+                       placeholder="Example: Saka-Saka...">
+            </div>
+
+            <!-- FILTER BUTTONS -->
+            <div class="filter-buttons" aria-label="Filter dishes">
+
+                <button class="filter-btn active"
+                        data-category="all">
+                    All Dishes
+                </button>
+
+                <button class="filter-btn"
+                        data-category="traditional">
+                    Traditional
+                </button>
+
+                <button class="filter-btn"
+                        data-category="grilled">
+                    Grilled
+                </button>
+
+                <button class="filter-btn"
+                        data-category="local">
+                    Local Favorites
+                </button>
+
+            </div>
+
+            <p id="dish-count" class="dish-count" aria-live="polite"></p>
+
+            <div id="dish-grid" class="dish-grid">
+            </div>
+
+            <!--FORM -->
+            <section id="suggestion-form" class="form-section">
+
+                <div class="form-heading">
+                    <p class="eyebrow">YOUR VOICE MATTERS</p>
+                    <h2>Suggest a Traditional Dish</h2>
+
+                    <p>
+                        Know a traditional Congolese dish that
+                        deserves to be featured? Share it with us.
+                    </p>
+                </div>
+
+                <form id="dish-form">
+
+                    <div class="form-group">
+                        <label for="visitor-name">Your Name</label>
+                        <input type="text"
+                               id="visitor-name"
+                               name="visitor-name"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dish-name">Dish Name</label>
+                        <input type="text"
+                               id="dish-name"
+                               name="dish-name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dish-description">
+                            Tell us about this dish
+                        </label>
+
+                        <textarea id="dish-description"
+                                  name="dish-description"
+                                  rows="4"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Submit Suggestion
+                    </button>
+
+                    <p id="form-message" role="status"
+                       aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">Taste of Congo</a>
+
+        <p>Discover the flavors and traditions of Congolese cuisine.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a href="ingredients.html">Ingredients</a>
+            <a href="references.html">References</a>
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="current-year"></span> Taste of Congo.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
